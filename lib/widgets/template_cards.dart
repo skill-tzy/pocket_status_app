@@ -8,6 +8,7 @@ class TemplateCardWrapper extends StatelessWidget {
   final String title;
   final String subtitle;
   final Widget displayWidget;
+  final String? imageAsset;
   final bool isEnabled;
   final ValueChanged<bool>? onToggle;
 
@@ -16,6 +17,7 @@ class TemplateCardWrapper extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.displayWidget,
+    this.imageAsset,
     this.isEnabled = true,
     this.onToggle,
   });
@@ -42,12 +44,19 @@ class TemplateCardWrapper extends StatelessWidget {
           Container(
             height: 180,
             width: double.infinity,
-            padding: const EdgeInsets.all(16),
+            padding: imageAsset == null ? const EdgeInsets.all(16) : EdgeInsets.zero,
             decoration: BoxDecoration(
               color: Colors.black,
               borderRadius: BorderRadius.circular(16),
             ),
-            child: displayWidget,
+            child: imageAsset == null
+                ? displayWidget
+                : Image.asset(
+                    imageAsset!,
+                    width: double.infinity,
+                    height: double.infinity,
+                    fit: BoxFit.contain,
+                  ),
           ),
           const SizedBox(height: 16),
           Row(

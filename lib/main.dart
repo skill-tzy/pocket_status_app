@@ -495,6 +495,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     title: "Waktu",
                     subtitle: "Menampilkan waktu dan tanggal",
                     displayWidget: buildTemplate1(cuacaData, sholatData),
+                    imageAsset: 'assets/waktu.jpg',
                     isEnabled: activeTemplates['clock']!,
                     onToggle: (val) => _toggleTemplate('clock', val),
                   ),
@@ -502,6 +503,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     title: "Cuaca & Air Quality",
                     subtitle: "Suhu, Kelembaban, dan AQI real-time",
                     displayWidget: buildTemplate2(cuacaData),
+                    imageAsset: 'assets/cuaca_air_quality.jpg',
                     isEnabled: activeTemplates['weather']!,
                     onToggle: (val) => _toggleTemplate('weather', val),
                   ),
@@ -511,6 +513,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     displayWidget: const SensorPreview(
                       SensorPreviewKind.environment,
                     ),
+                    imageAsset: 'assets/lingkungan.jpg',
                     isEnabled: activeTemplates['environment']!,
                     onToggle: (val) => _toggleTemplate('environment', val),
                   ),
@@ -520,6 +523,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     displayWidget: const SensorPreview(
                       SensorPreviewKind.pressure,
                     ),
+                    imageAsset: 'assets/tekanan_cuaca.jpg',
                     isEnabled: activeTemplates['pressure']!,
                     onToggle: (val) => _toggleTemplate('pressure', val),
                   ),
@@ -529,6 +533,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     displayWidget: const SensorPreview(
                       SensorPreviewKind.comfort,
                     ),
+                    imageAsset: 'assets/kenyamanan.jpg',
                     isEnabled: activeTemplates['comfort']!,
                     onToggle: (val) => _toggleTemplate('comfort', val),
                   ),
@@ -539,6 +544,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     displayWidget: const SensorPreview(
                       SensorPreviewKind.minMax,
                     ),
+                    imageAsset: 'assets/min_max.jpg',
                     isEnabled: activeTemplates['env_minmax']!,
                     onToggle: (val) => _toggleTemplate('env_minmax', val),
                   ),
@@ -548,6 +554,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     displayWidget: const SensorPreview(
                       SensorPreviewKind.skinTemp,
                     ),
+                    imageAsset: 'assets/suhu_kulit.jpg',
                     isEnabled: activeTemplates['ir_temp']!,
                     onToggle: (val) => _toggleTemplate('ir_temp', val),
                   ),
@@ -556,6 +563,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     subtitle:
                         "Detak jantung dan SpO2 (perkiraan) dari MAX30102",
                     displayWidget: const SensorPreview(SensorPreviewKind.pulse),
+                    imageAsset: 'assets/detak_jantung.jpg',
                     isEnabled: activeTemplates['pulse']!,
                     onToggle: (val) => _toggleTemplate('pulse', val),
                   ),
@@ -563,6 +571,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     title: "Pasar Finansial",
                     subtitle: "Kurs USD, Harga Emas, & Bitcoin",
                     displayWidget: buildTemplate3(financeData),
+                    imageAsset: 'assets/pasar_finansial.jpg',
                     isEnabled: activeTemplates['finance']!,
                     onToggle: (val) => _toggleTemplate('finance', val),
                   ),
@@ -570,6 +579,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     title: "Jadwal Sholat",
                     subtitle: "Countdown & Jadwal Sholat Otomatis",
                     displayWidget: buildTemplate4(sholatData),
+                    imageAsset: 'assets/jadwal_sholat.jpg',
                     isEnabled: activeTemplates['jadwal_sholat']!,
                     onToggle: (val) => _toggleTemplate('jadwal_sholat', val),
                   ),
@@ -578,6 +588,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     title: "Mode Idle (Wajah Kucing)",
                     subtitle: "Animasi default saat santai",
                     displayWidget: buildTemplate5(sportData),
+                    imageAsset: 'assets/mode_idle.jpg',
                     isEnabled: activeTemplates['catface']!,
                     onToggle: (val) => _toggleTemplate('catface', val),
                   ),
